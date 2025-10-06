@@ -1,14 +1,3 @@
-"""
-Knowledge Base for Career Recommendation System
-=============================================
-
-Berisi semua pengetahuan domain tentang:
-- Career paths dan kriteria
-- Rules dengan certainty factors
-- Market insights
-- Forward chaining rules
-"""
-
 from typing import Dict, List, Optional
 from models import (
     Criteria, CareerPath, Question, Rule, MarketInsight, 

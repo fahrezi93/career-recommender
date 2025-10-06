@@ -1,7 +1,3 @@
-"""
-Test suite for the Career Recommendation System
-"""
-
 import pytest
 from fastapi.testclient import TestClient
 from main import app

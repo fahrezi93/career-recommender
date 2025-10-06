@@ -1,17 +1,3 @@
-"""
-Career Recommendation System Backend
-===================================
-
-A Python-based expert system for career recommendation using:
-- Forward Chaining inference engine
-- Certainty Factor (CF) calculations
-- Multiple Criteria Decision Making (MCDM)
-- REST API with FastAPI
-
-Author: AI Assistant
-Version: 1.0
-"""
-
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
