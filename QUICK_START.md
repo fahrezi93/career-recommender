@@ -1,6 +1,6 @@
 # 🚀 Quick Start Guide - Career Recommendation System
 
-## Cara Menjalankan Sistem Baru
+## Cara Menjalankan Sistem Baru ini
 
 ### 1. **Install Dependencies**
 ```bash
